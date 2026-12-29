@@ -1,9 +1,9 @@
 {
- "code": 13,
- "name": "0.13",
- "sha256": "4ee075c3cf3edef169615fc2e43831c392dd51a8b599eb7446632ce1384f3ece",
+ "code": 14,
+ "name": "0.14",
+ "sha256": "c01af2b3d54ab25a01e41a927aef660b4a35c35b4fbd867dcaace0ab4789ec80",
  "notes": [
-  "Lohnabrechnungen im DATEV-Format werden genauer gelesen, auch schief fotografiert",
-  "Urlaub laut Abrechnung vergleichen und übernehmen"
+  "Abrechnung: Stunden- und Tagefelder oben rechts werden gelesen, leere Felder werden angezeigt",
+  "Bezahlte Monatsstunden aus Gehalt und Stundensatz"
  ]
 }

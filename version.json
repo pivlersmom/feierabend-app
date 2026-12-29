@@ -1,10 +1,10 @@
 {
- "code": 11,
- "name": "0.11",
- "sha256": "904039f68bd0defac784f275bff710779c2c3c1147c032fb755003cebc7c6185",
+ "code": 12,
+ "name": "0.12",
+ "sha256": "27d5d7a027e7265ee47c56cafeb249a5cd0ee1ad185ab45864179bbcf3ab3f84",
  "notes": [
-  "Spracheingabe: Datum und Uhrzeit rechnet jetzt die App, viel genauer",
-  "Wiederholungen wie: jeden Freitag im Januar und Februar",
-  "Ladefortschritt der KI sichtbar"
+  "Lohnabrechnung scannen oder als PDF öffnen und mit der App vergleichen",
+  "Gehalt oder Stundenlohn einstellbar",
+  "Kürzung und Kurzarbeitergeld prüfen"
  ]
 }

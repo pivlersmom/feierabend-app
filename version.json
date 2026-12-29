@@ -1,9 +1,9 @@
 {
- "code": 9,
- "name": "0.9",
- "sha256": "370e94b014484d5a4985f8ae14699b62f0814c7cba680fcf855d7d4a8c030175",
+ "code": 10,
+ "name": "0.10",
+ "sha256": "3674a2dc64fcb5049d4a9181cd7bfc61338f88c1d045edc2aea8c7346bc5c898",
  "notes": [
-  "Kurzarbeit: Push-Antwort, Kalenderwort und Rechner",
-  "Updates direkt in der App, Prüfung einmal pro Woche"
+  "Per Sprache eintragen: Gemini Nano läuft auf dem Handy (Test)",
+  "Urlaub, Zeiten, Pausen, Notdienst und Kalendertermine ansagen, Vorschlag prüfen, übernehmen"
  ]
 }

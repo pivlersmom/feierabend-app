@@ -1,10 +1,9 @@
 {
- "code": 12,
- "name": "0.12",
- "sha256": "27d5d7a027e7265ee47c56cafeb249a5cd0ee1ad185ab45864179bbcf3ab3f84",
+ "code": 13,
+ "name": "0.13",
+ "sha256": "4ee075c3cf3edef169615fc2e43831c392dd51a8b599eb7446632ce1384f3ece",
  "notes": [
-  "Lohnabrechnung scannen oder als PDF öffnen und mit der App vergleichen",
-  "Gehalt oder Stundenlohn einstellbar",
-  "Kürzung und Kurzarbeitergeld prüfen"
+  "Lohnabrechnungen im DATEV-Format werden genauer gelesen, auch schief fotografiert",
+  "Urlaub laut Abrechnung vergleichen und übernehmen"
  ]
 }

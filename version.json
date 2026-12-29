@@ -1,9 +1,10 @@
 {
- "code": 10,
- "name": "0.10",
- "sha256": "3674a2dc64fcb5049d4a9181cd7bfc61338f88c1d045edc2aea8c7346bc5c898",
+ "code": 11,
+ "name": "0.11",
+ "sha256": "904039f68bd0defac784f275bff710779c2c3c1147c032fb755003cebc7c6185",
  "notes": [
-  "Per Sprache eintragen: Gemini Nano läuft auf dem Handy (Test)",
-  "Urlaub, Zeiten, Pausen, Notdienst und Kalendertermine ansagen, Vorschlag prüfen, übernehmen"
+  "Spracheingabe: Datum und Uhrzeit rechnet jetzt die App, viel genauer",
+  "Wiederholungen wie: jeden Freitag im Januar und Februar",
+  "Ladefortschritt der KI sichtbar"
  ]
 }
